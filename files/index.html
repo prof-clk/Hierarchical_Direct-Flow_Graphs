@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hierarchical Direct Flow Graph: interactive maps</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        max-width: 900px;
+        margin: 30px auto;
+        padding: 0 16px;
+        color: #1B2631;
+        line-height: 1.5
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%
+      }
+
+      td,
+      th {
+        border-bottom: 1px solid #ddd;
+        padding: 6px 8px;
+        text-align: left;
+        font-size: 14px
+      }
+
+      a {
+        color: #1a5276
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Hierarchical Direct Flow Graph: interactive maps</h1>
+    <p>Supplementary maps (Online Resource) of the case study: work centers, workstations and operations drawn as nested boxes with a direct-flow graph on top. Each page is self-contained and works offline. Use the mouse wheel to zoom, drag to pan, double-click to reset, and hover over a box to highlight its links.</p>
+    <table>
+      <tr>
+        <th>#</th>
+        <th>Level</th>
+        <th>View</th>
+        <th>Reading</th>
+        <th></th>
+        <th></th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Work center level</td>
+        <td>Frequency</td>
+        <td>Boxes: 23 work centers. Line width and color: transition frequency.</td>
+        <td>
+          <a href="maps/SM-Graph-1_Workcenter-Frequency.html">open</a>
+        </td>
+        <td>
+          <a href="svg/SM-Graph-1_Workcenter-Frequency.svg">SVG</a>
+        </td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Work center level</td>
+        <td>Performance</td>
+        <td>Line color: mean waiting time; width: frequency.</td>
+        <td>
+          <a href="maps/SM-Graph-2_Workcenter-Performance.html">open</a>
+        </td>
+        <td>
+          <a href="svg/SM-Graph-2_Workcenter-Performance.svg">SVG</a>
+        </td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Workstation level</td>
+        <td>Frequency</td>
+        <td>Boxes: 47 workstations inside 23 work centers.</td>
+        <td>
+          <a href="maps/SM-Graph-3_Workstation-Frequency.html">open</a>
+        </td>
+        <td>
+          <a href="svg/SM-Graph-3_Workstation-Frequency.svg">SVG</a>
+        </td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Workstation level</td>
+        <td>Performance</td>
+        <td>Line color: mean waiting time; width: frequency.</td>
+        <td>
+          <a href="maps/SM-Graph-4_Workstation-Performance.html">open</a>
+        </td>
+        <td>
+          <a href="svg/SM-Graph-4_Workstation-Performance.svg">SVG</a>
+        </td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Operation level</td>
+        <td>Frequency</td>
+        <td>Boxes: 248 operations inside workstations and work centers.</td>
+        <td>
+          <a href="maps/SM-Graph-5_Activity-Frequency.html">open</a>
+        </td>
+        <td>
+          <a href="svg/SM-Graph-5_Activity-Frequency.svg">SVG</a>
+        </td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Operation level</td>
+        <td>Performance</td>
+        <td>Line color: mean waiting time; width: frequency.</td>
+        <td>
+          <a href="maps/SM-Graph-6_Activity-Performance.html">open</a>
+        </td>
+        <td>
+          <a href="svg/SM-Graph-6_Activity-Performance.svg">SVG</a>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
